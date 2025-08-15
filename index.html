@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi App PWA</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <style>
+    body { font-family: -apple-system, system-ui, Arial, sans-serif; margin: 0; padding: 0; }
+    header { padding: 16px; border-bottom: 1px solid #eee; }
+    main { padding: 16px; }
+    .card { border: 1px solid #eee; border-radius: 12px; padding: 16px; }
+    .hidden { display:none; }
+    button { font-size: 16px; padding: 10px 14px; border-radius: 8px; border: 1px solid #ddd; background: #fafafa; }
+    input { font-size: 16px; padding: 10px; border-radius: 8px; border: 1px solid #ddd; width: 100%; }
+    .row { display: grid; gap: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Mi App PWA</strong>
+  </header>
+  <main>
+    <div class="card">
+      <p>Esta es tu PWA base. Funciona offline y se puede "Agregar a pantalla de inicio".</p>
+      <p>Prueba el almacenamiento local:</p>
+      <div class="row">
+        <input id="note" placeholder="Escribe una nota..." />
+        <button id="save">Guardar</button>
+        <button id="clear">Borrar</button>
+      </div>
+      <p id="saved" class="hidden"></p>
+    </div>
+    <p style="margin-top:16px;font-size:14px;color:#666">Versión <span id="version"></span></p>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
